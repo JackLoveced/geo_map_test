@@ -1,0 +1,30 @@
+{
+  "name": "geo_map_test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "山河智图 · 在线 WebGIS 交互工作台（预览 + 登录解锁高级工具）",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c cyan,green \"node server/index.js\" \"vite --host 127.0.0.1 --port 5173\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "node server/index.js",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.2.0",
+    "express": "^4.21.2",
+    "geotiff": "^2.1.3",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "proj4": "^2.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "playwright-core": "^1.49.1",
+    "vite": "^6.0.7"
+  }
+}

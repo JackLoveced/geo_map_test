@@ -1,0 +1,25 @@
+{
+  "id": "dem_dali",
+  "name": "苍山洱海 DEM",
+  "width": 320,
+  "height": 300,
+  "bounds": [
+    100.03119,
+    25.576996,
+    100.32119,
+    25.836996
+  ],
+  "bounds_wgs84": [
+    100.03,
+    25.58,
+    100.32,
+    25.84
+  ],
+  "crs": "GCJ-02",
+  "unit": "m",
+  "min": 1382.0,
+  "max": 4073.0,
+  "mean": 2351.5,
+  "source": "SRTM / Copernicus DEM (Terrain Tiles)",
+  "resolution_m": 90.9
+}

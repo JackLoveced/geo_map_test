@@ -1,0 +1,8 @@
+node_modules/
+dist/
+/data/
+_tmp_tiles/
+*.log
+.DS_Store
+_shots/
+.workbuddy/
